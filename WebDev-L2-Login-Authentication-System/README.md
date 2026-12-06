@@ -1,4 +1,4 @@
-# Forma — Login Authentication System
+# Nova — Login Authentication System
 
 Oasis Infobyte Internship · Web Development & Designing · Level 2 · Task 4
 
@@ -22,3 +22,4 @@ This is an educational client-side demo, not production authentication. SHA-256 
 
 ## Technologies
 HTML5 · CSS3 · Vanilla JavaScript · Web Crypto API · Local Storage · Session Storage
+
